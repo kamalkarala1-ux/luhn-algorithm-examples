@@ -51,10 +51,13 @@ account status, available funds, or payment authorization.
 Use only fictional sequences or approved sandbox test data.
 Never submit real payment card information.
 
+## Available examples
+
+- [JavaScript example](javascript/luhn.js)
+- [Python example](python/luhn.py)
+
 ## Project roadmap
 
-- JavaScript educational examples
-- Python educational examples
 - Java educational examples
 - PHP educational examples
 - Automated checksum tests
